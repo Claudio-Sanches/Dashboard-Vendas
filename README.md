@@ -45,8 +45,8 @@ Este projeto contém um dashboard de vendas e uma amostra de dados financeiros p
 - Microsoft Excel ou Google Sheets para abrir a planilha.
 - Qualquer leitor de PDF para visualizar o dashboard.
 
+---
 > by CBS construido no VSCode com auxilio do Copilot
-
 ---
 
 # Sales Dashboard (English Version)
@@ -96,7 +96,8 @@ This project contains a sales dashboard and a sample of financial data for analy
 - Microsoft Excel or Google Sheets to open the spreadsheet.
 - Any PDF reader to view the dashboard.
 
+---
 > by CBS built in VSCode with Copilot assistance
-
+---
 
 
